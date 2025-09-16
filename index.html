@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Presentación - Aldo Aldair Perez Torres</title>
+  <style>
+    /* Colores base */
+    :root {
+      --primary: #2563eb;
+      --secondary: #1e293b;
+      --light: #f8fafc;
+      --muted: #64748b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1e3a8a, #0f172a);
+      color: var(--light);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      max-width: 900px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+      background: var(--primary);
+      padding: 30px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .header p {
+      margin-top: 8px;
+      font-size: 16px;
+      color: var(--light);
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 30px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .badges {
+      margin-top: 15px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      background: var(--secondary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      color: var(--light);
+      font-weight: 500;
+    }
+
+    .footer {
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .footer a {
+      text-decoration: none;
+      color: var(--light);
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    .footer a:hover {
+      color: var(--primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 22px;
+      }
+      .content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="card">
+    <div class="header">
+      <h1>Aldo Aldair Perez Torres</h1>
+      <p>Desarrollador Web · HTML / CSS / JavaScript · Firebase</p>
+    </div>
+
+    <div class="content">
+      <p><strong>Sobre mí:</strong> Hola, soy Aldo. Me apasiona el desarrollo de páginas web y la creación de experiencias digitales atractivas, accesibles y funcionales. Busco combinar el diseño con la lógica para construir soluciones modernas que hagan más fácil la vida de las personas.</p>
+      
+      <div class="badges">
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript (ES9+)</span>
+        <span class="badge">Firebase</span>
+      </div>
+
+      <p style="margin-top:20px;"><strong>Resumen profesional:</strong> Actualmente me encuentro en formación como desarrollador web, con interés en proyectos que integren diseño responsive, optimización de rendimiento y buenas prácticas de programación. Mi objetivo es dominar frameworks modernos y crear aplicaciones escalables y seguras.</p>
+    </div>
+
+    <div class="footer">
+      <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+      <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+    </div>
+  </section>
+</body>
+</html>
